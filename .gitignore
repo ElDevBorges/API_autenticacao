@@ -32,3 +32,6 @@ bin/
 .env
 
 build/
+target/
+*.jar
+.idea/
